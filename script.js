@@ -19,5 +19,5 @@ function addTask() {
   li.appendChild(deleteBtn);
   document.getElementById("taskList").appendChild(li);
 
-  taskInput.value = ""; // clear input after adding
+  taskInput.value = ""; 
 }
